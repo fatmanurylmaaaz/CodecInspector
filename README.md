@@ -80,7 +80,7 @@ CodecInspector/
 ├── thumbnails/                # Generated thumbnails
 ├── reports/                   # Generated HTML/PDF/CSV reports & converted videos (gitignored)
 ├── temp/                      # Uploaded-file scratch space (gitignored)
-└── screenshots/               # README screenshots/GIFs
+└── screenshots/               # README screenshots
 ```
 
 **Design principle:** ffprobe/ffmpeg calls, metadata parsing, scoring, and reporting are each isolated in their own service, so `dashboard.py` and `batch_dashboard.py` stay thin and only handle UI/state.
@@ -100,7 +100,7 @@ CodecInspector/
 ### Setup
 
 ```bash
-git clone https://github.com/fatmanurylmaaaz/CodecInspector.git 
+git clone https://github.com/fatmanurylmaaaz/CodecInspector.git
 cd CodecInspector
 
 python -m venv .venv
@@ -169,7 +169,9 @@ Each factor also produces a ✔ good / ⚠ warning / ✘ bad badge, plus a **Str
 
 ## 🗺️ Roadmap
 
-- [ ] Support for AV1 transcoding
+Planned for future versions:
+
+- [ ] AV1 transcoding support
 - [ ] Configurable target bitrate/resolution presets
 - [ ] Drag & drop batch folder upload (zip) for environments without local file access
 - [ ] Dockerfile for one-command deployment
@@ -181,3 +183,4 @@ Each factor also produces a ✔ good / ⚠ warning / ✘ bad badge, plus a **Str
 Released under the [MIT License](LICENSE).
 
 ---
+
